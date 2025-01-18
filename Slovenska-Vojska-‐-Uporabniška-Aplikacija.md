@@ -2,10 +2,10 @@
 Aplikacija Slovenska Vojska je spletna aplikacija, zasnovana za upravljanje gradiv, testov in obvestil v vojaškem okolju. Namenjena je poenostavitvi administrativnih nalog ter omogočanju enostavnejše interakcije med različnimi uporabniškimi vlogami, kot so uporabniki, profesorji in administratorji.
 
 # Tehnologije
-Frontend: Vue.js 3
-Backend: Supabase
-Baza podatkov: PostgreSQL (Supabase)
-Slogovna predloga: CSS (Scoped Styles)
+* Frontend: Vue.js 3
+* Backend: Supabase
+* Baza podatkov: PostgreSQL (Supabase)
+* Slogovna predloga: CSS (Scoped Styles)
 
 # Struktura Projektnih Funkcionalnosti
 
@@ -25,7 +25,7 @@ Omogoča funkcije za dodajanje, brisanje ali posodabljanje podatkov.
 Aplikacija uporablja Supabase Realtime za obveščanje o spremembah v tabelah obvestila in gradiva.
 
 # Uporabniške Vloge
-Gost: Ogled javnih strani.
-Profesor: Dodajanje novih gradiv.
-Administrator: Spreminjanje statusa gradiv, urejanje uporabnikov in dostop do Admin Dashboarda.
+* Gost: Ogled javnih strani.
+* Profesor: Dodajanje novih gradiv.
+* Administrator: Spreminjanje statusa gradiv, urejanje uporabnikov in dostop do Admin Dashboarda.
 
